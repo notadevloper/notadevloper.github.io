@@ -1,0 +1,40 @@
+
+body {
+  background-color: #181818;
+}
+
+
+h1 {
+color:white; 
+font-family: Monospace;
+text-align: center; 
+}
+
+h2 {
+color:white; 
+font-family: Monospace;
+}
+
+p {
+color:white; 
+font-family: Monospace;
+text-align: top; 
+}
+
+a:hover {
+  background-color: pink;
+  color : red;
+  font-size: 18px;
+  font-family: Impacted;
+}
+
+a {
+
+font-family:monospace
+
+} 
+
+
+
+
+
